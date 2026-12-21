@@ -1,67 +1,158 @@
-# Hi, I'm [Name / Handle]
+\<div align="center">
 
-**Data Science Student (EST — École Supérieure de Technologie, Morocco) | Linux Enthusiast | Exploring AI, Automation & Software Engineering**
+# Data Science Student
 
-I am a Data Science student from El Aioun Sidi Mellouk, Morocco, focused on building a solid foundation in programming, Linux environments, automation, and applied artificial intelligence. I prefer lightweight, efficient tooling, hands-on experimentation, and learning in public.
+### Linux Enthusiast · AI Explorer · Developer
 
-- **Education:** Data Science (SIID) — École Supérieure de Technologie (EST), Morocco
-- **Background:** Baccalaureate in Sciences Physiques (Experimental Sciences), 14.20/20
-- **Primary Environment:** Fedora Workstation 44 (`x86_64`) • Hyprland • Wayland • Zsh • Kitty
-- **Focus Areas:** Python Development, Data Science, AI Automation, Linux Customization, Networking & Cybersecurity Fundamentals
-- **Goal:** Internships, engineering-school pathways, and practical open-source / software collaborations
+*Building my technical foundation, exploring intelligent systems, and learning by creating.*
+
+\<br/>
+
+\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN/](https://www.linkedin.com/in/YOUR_LINKEDIN/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="mailto\:YOUR_EMAIL">   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:14233b,100:0d1117&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:0d1117,50:14233b,100:0d1117\&height=2\&section=header)" width="100%" alt="divider"/>
+
+\</div>
+
+## `01` — About Me
+
+Hello! I'm a Data Science student from Morocco with a strong interest in technology, software development, and open-source systems.
+
+I enjoy understanding how things work, experimenting with different technologies, and turning ideas into practical projects.
+
+My interests are centered around:
+
+- **Artificial Intelligence & Data Science** — Exploring intelligent systems and data-driven technologies.
+- **Software Development** — Learning Python and building practical applications.
+- **Linux & Open Source** — Using Fedora as my daily environment and customizing my workflow with Hyprland.
+- **Cybersecurity & Networking** — Exploring computer networks, Linux security, and system fundamentals.
+- **Automation** — Experimenting with Python, Playwright, and AI-powered workflows.
+
+I believe in learning through experimentation, building real things, and continuously improving my technical skills.
+
+## `02` — Technical Stack
+
+### Programming & Web
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white](https://img.shields.io/badge/Bash-4EAA25?style=flat-square\&logo=gnubash\&logoColor=white)"/>
+\</p>
+
+### Operating Systems & Environment
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square\&logo=fedora\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black](https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square\&logo=hyprland\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Zsh-89E051?style=flat-square&logo=zsh&logoColor=black](https://img.shields.io/badge/Zsh-89E051?style=flat-square\&logo=zsh\&logoColor=black)"/>
+\</p>
+
+### Databases & Development Tools
+
+\<p>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square\&logo=playwright\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square\&logo=virtualbox\&logoColor=white)"/> \</p>
+
+### AI & Automation
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white](https://img.shields.io/badge/Groq-F55036?style=flat-square\&logo=groq\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white](https://img.shields.io/badge/n8n-EA4B71?style=flat-square\&logo=n8n\&logoColor=white)"/>
+\</p>
+
+## `03` — Featured Projects
+
+| Project                  | Description                                                          | Technologies            |
+| :----------------------- | :------------------------------------------------------------------- | :---------------------- |
+| **Hyprland Environment** | Customized Fedora Linux desktop environment.                         | Fedora, Hyprland, Shell |
+| **Absences EST**         | Student attendance management web project.                           | Web, XAMPP              |
+| **MoneyAI**              | Personal AI/finance-related project experiment.                      | To be documented        |
+| **ClipGenius**           | Creative and AI-related project experiment.                          | To be documented        |
+| **Python Automation**    | Browser automation and educational application tracking experiments. | Python, Playwright      |
+
+> Detailed repository links and documentation will be added as projects are published and verified.
+
+## `04` — Currently Exploring
+
+```python
+class Developer:
+    def __init__(self):
+        self.field = "Data Science"
+
+        self.interests = [
+            "Artificial Intelligence",
+            "Data Science",
+            "Software Engineering",
+            "Linux & Open Source",
+            "Cybersecurity",
+            "Automation"
+        ]
+
+        self.current_focus = [
+            "Improving Python",
+            "Learning Data Science",
+            "Building practical projects",
+            "Exploring AI technologies"
+        ]
+
+    def mindset(self):
+        return "Learn. Build. Experiment. Improve."
+
+
+developer = Developer()
+print(developer.mindset())
+```
+
+## `05` — Development Environment
+
+| Component        | Environment     |
+| :--------------- | :-------------- |
+| Operating System | Fedora Linux 44 |
+| Window Manager   | Hyprland        |
+| Display Server   | Wayland         |
+| Shell            | Zsh             |
+| Terminal         | Kitty           |
+| Status Bar       | Waybar          |
+| Launcher         | Rofi            |
+| Editor           | VS Code         |
+| Main Language    | Python          |
+
+## `06` — Education & Learning
+
+- **EST — Data Science**
+- **1 Million Prompter — dub.ai**
+- **UNDP Digital, AI and Innovation Hub Internship** — details to be verified.
+
+Continuously strengthening foundations in programming, databases, Linux, and artificial intelligence.
+
+## `07` — Languages
+
+- Arabic
+- English
+- French
+- Moroccan Darija
+
+## `08` — Beyond the Code
+
+Exploring new technologies, customizing Linux environments, researching software, and learning something new.
+
+Interested in open-source communities, technical experimentation, and understanding the systems behind the software I use.
 
 ---
 
-### Technical Stack & Current Proficiency
+\<div align="center">
 
-| Category | Technologies | Status |
-| :--- | :--- | :--- |
-| **Languages** | **Python** (fundamentals, strings, modules, scripts, automation) | Actively Learning |
-| | **SQL** (relational concepts, queries, schema design) | Academic & Practical Exposure |
-| | **HTML / CSS / JavaScript** (interfaces, editing & customizing repos) | Project Exposure |
-| | **Bash / Shell** (CLI workflows, config management, troubleshooting) | Practical Daily Usage |
-| | **Lua** (configuration files) | Configuration Exposure |
-| **Data & Databases** | MySQL, SQLite, Microsoft Access, MySQL Workbench, XAMPP | Academic & Local Dev |
-| **Automation & AI** | Playwright, n8n, Groq API, Gemini, Prompt Engineering | Experimental / Exploring |
-| **Linux & Environment** | Fedora 44, Hyprland (`0.57`), Waybar, Rofi, Kitty, Zsh, DNF/RPM, Distrobox (Ubuntu), VirtualBox | Daily Driver & Customization |
-| **Dev Tools** | VS Code, Git & GitHub, Brave, fzf, Fastfetch | Daily Workflow |
-| **Networking** | Linux wireless interfaces (`iwlwifi`), router admin, IP/local networks, Wi-Fi troubleshooting | Learning & Lab Exposure |
+### Thanks for visiting my profile.
 
----
+*Always learning. Always building.*
 
-### Featured Projects & Experiments
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:14233b,100:0d1117&height=2&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:0d1117,50:14233b,100:0d1117\&height=2\&section=footer)" width="100%" alt="divider"/>
 
-| Project | Type | Description | Status |
-| :--- | :--- | :--- | :--- |
-| **[Fedora-Hyprland / Hyprland-Dots](#)** | Linux Rice / Config | Custom keyboard-driven Wayland desktop setup on Fedora 44 featuring Hyprland, Waybar, Rofi, SwayNotificationCenter, and tuned configs for an 8 GB RAM HP EliteBook 840 G5. | Active |
-| **[Browser Automation Tracker](#)** | Python / Automation | Python + Playwright script experiment to monitor Moroccan higher-education registration portals with spreadsheet data and manual CAPTCHA handling. | Experimental |
-| **[Absences EST](#)** | Web / Academic | Student attendance web application maintained in a local XAMPP environment (`/opt/lampp/htdocs/absences-esto/`). | Academic / Local |
-| **[Electro El Aioun](#)** | E-Commerce / Digital | Local electronics retail presence (El Aioun Sidi Mellouk) managing product listings, pricing, social media marketing (TikTok/Instagram), and a 14-day warranty workflow. | Live Business |
-| **[AI Content Workflow](#)** | Automation / AI | Exploratory workflow using self-hosted **n8n** and cloud AI APIs (**Groq**, **Gemini**) for automated content pipelines. | Experimental |
-| **[MoneyAI / ClipGenius / TTY Clock](#)** | Utilities & Dev | Local development directories covering terminal utilities and AI-assisted app experiments *(repos to be published once cleaned & documented)*. | In Progress |
+\<sub>Morocco · Open Source · Technology\</sub>
 
----
-
-### Training & Activities
-
-- **1 Million Prompter** — *dub.ai* *(verify date & credential link before publishing)*
-- **School Champion Sports Diploma** — *Team Football Competition*
-- **UNDP Digital, AI and Innovation Hub Internship** — *(Add exact dates, official title, and responsibilities once confirmed)*
-
----
-
-### Hardware & Efficiency Philosophy
-
-I develop primarily on an **HP EliteBook 840 G5** (Intel Core i5-8350U, 8 GB RAM, Intel UHD 620). Working within modest hardware constraints shaped my preference for:
-- Minimal, keyboard-driven Wayland tiling window managers over heavy desktop environments.
-- Lightweight CLI tools, Distrobox containers, and lean background services.
-- Cloud AI APIs (Groq, Gemini) rather than resource-heavy local LLM inference.
-
----
-
-### Languages & Connect
-
-- **Languages:** Arabic (Modern Standard Arabic & Moroccan Darija) • English (technical docs & coding) • French (academic contexts)
-- **GitHub:** `https://github.com/YOUR_USERNAME`
-- **LinkedIn:** `https://linkedin.com/in/YOUR_PROFILE`
-- **Email:** `your.email@example.com`
+\</div>
